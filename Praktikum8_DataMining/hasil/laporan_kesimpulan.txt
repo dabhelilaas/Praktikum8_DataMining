@@ -1,0 +1,25 @@
+LAPORAN KESIMPULAN PRAKTIKUM 8 DATA MINING
+================================================
+
+1. Data bersih memiliki 50656 baris dan 20 kolom.
+2. Jumlah klaster K-Means terpilih adalah 2.
+3. Apriori menghasilkan 242 itemset dan 18 aturan.
+   FP-Growth menghasilkan 242 itemset dan 18 aturan.
+   Jumlah itemset sama: True.
+   Jumlah aturan sama: True.
+
+4. Tiga aturan asosiasi Apriori dengan lift tertinggi:
+   1. {'sosmed=Tinggi', 'ipk=Rendah'} -> {'stress=Tinggi'}; lift = 2.6267, confidence = 0.5878.
+   2. {'stress=Tinggi', 'ipk=Rendah'} -> {'sosmed=Tinggi'}; lift = 2.5823, confidence = 0.8353.
+   3. {'stress=Tinggi'} -> {'sosmed=Tinggi'}; lift = 2.3394, confidence = 0.7567.
+
+5. Hasil evaluasi model prediksi:
+   ipk: MAE=0.2290, RMSE=0.3004, R2=0.8079.
+   lama_studi_tahun: MAE=0.3256, RMSE=0.4287, R2=0.7779.
+
+6. Fitur paling berpengaruh:
+   Untuk ipk, fitur teratas adalah jam_sosmed_per_hari (importance=0.4342).
+   Untuk lama_studi_tahun, fitur teratas adalah jam_sosmed_per_hari (importance=0.4029).
+
+7. Kesimpulan:
+   Gunakan profil rata-rata klaster pada T09_profil_klaster.csv, aturan asosiasi pada file T11, serta feature importance untuk menjelaskan pola perilaku yang berkaitan dengan IPK dan lama studi. Ingat bahwa asosiasi dan prediksi tidak otomatis membuktikan sebab-akibat.
